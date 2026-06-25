@@ -1,0 +1,23 @@
+# Jupyter 核心
+jupyter>=1.0.0
+ipykernel>=6.0.0
+
+# 数据处理
+numpy>=1.24.0
+pandas>=2.0.0
+
+# 可视化
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# 机器学习
+scikit-learn>=1.3.0
+
+# 计算机视觉 / YOLO
+ultralytics>=8.0.0
+opencv-python>=4.6.0
+torch>=1.8.0
+torchvision>=0.9.0
+
+# GUI
+PySide6>=6.5.0

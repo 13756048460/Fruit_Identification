@@ -1,0 +1,9 @@
+data
+fruit
+*.pt
+*.jpg
+*.png
+*.cache
+__pycache__/
+*.pyc
+.idea/

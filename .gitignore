@@ -1,9 +1,8 @@
-data
-fruit
-*.pt
-*.jpg
-*.png
+data/
+fruit/
 *.cache
 __pycache__/
 *.pyc
 .idea/
+**/.ipynb_checkpoints/
+*.zip
